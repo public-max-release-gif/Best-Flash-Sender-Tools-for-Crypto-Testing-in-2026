@@ -136,8 +136,6 @@ As blockchain adoption grows, so does the need for reliable testing infrastructu
 
 For questions, setup assistance, or general discussions about this project, feel free to contact me on Telegram:
 
-Telegram: https://t.me/miro_Hof
+Telegram: https://t.me/PTX_Dev
 
 ---
-
-*Last updated: June 2026*
